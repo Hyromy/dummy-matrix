@@ -1,0 +1,25 @@
+[project]
+name = "dummy-matrix"
+version = "1.0.0"
+description = "Pure-Python algebraic matrix operations"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["matrix", "linear-algebra", "math"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+authors = [
+    { name = "Hyromy", email = "formulajoel9@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Hyromy/dummy-matrix"
+Issues = "https://github.com/Hyromy/dummy-matrix/issues"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
